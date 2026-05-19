@@ -1,0 +1,12 @@
+{
+  "max_counter_wick_pct": 0.2,
+  "min_break_distance_pts": 7.0,
+  "min_or_width_pts": 40.0,
+  "max_or_width_pts": 120.0,
+  "tp_rr": 2.0,
+  "sl_buffer_pts": 1.0,
+  "last_entry_time": "12:00",
+  "force_close_time": "15:30",
+  "max_trades_per_session": 1,
+  "use_vwap_filter": true
+}

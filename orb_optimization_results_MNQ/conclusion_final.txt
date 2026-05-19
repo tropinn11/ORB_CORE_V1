@@ -1,0 +1,65 @@
+CONCLUSIÓN FINAL - OPTIMIZACIÓN ORB MES
+============================================================
+
+MEJOR CONFIGURACIÓN
+  max_counter_wick_pct: 0.2
+  min_break_distance_pts: 7.0
+  min_or_width_pts: 40.0
+  max_or_width_pts: 120.0
+  tp_rr: 2.0
+  sl_buffer_pts: 1.0
+  last_entry_time: 12:00
+  force_close_time: 15:30
+  max_trades_per_session: 1
+  use_vwap_filter: True
+
+MÉTRICAS IS
+  total_trades: 800
+  win_rate: 51.125
+  profit_factor: 1.3737
+  expectancy: 27.3926
+  total_pnl: 21914.1
+  max_drawdown_usd: -2112.4
+  max_drawdown_pct: 2.9778
+  sharpe: 1.6114
+  avg_rr: 0.1565
+  pct_tp: 0.0
+  pct_sl: 34.12
+  pct_forced: 0.0
+  stability_cv: 0.9428
+
+MÉTRICAS OOS (WFA)
+  total_trades: 576
+  win_rate: 49.6528
+  profit_factor: 1.3862
+  expectancy: 28.7552
+  total_pnl: 16563.0
+  max_drawdown_usd: -2281.6
+  max_drawdown_pct: 3.3933
+  sharpe: 1.6967
+  avg_rr: 0.1565
+  pct_tp: 0.0
+  pct_sl: 35.42
+  pct_forced: 0.0
+  stability_cv: 0.6593
+
+PARÁMETROS MÁS SENSIBLES (mayor varianza de score)
+  max_counter_wick_pct: varianza relativa 0.0000
+  min_break_distance_pts: varianza relativa 0.0000
+  min_or_width_pts: varianza relativa 0.0000
+  max_or_width_pts: varianza relativa 0.0000
+  tp_rr: varianza relativa 0.0000
+
+PARÁMETROS MÁS ROBUSTOS (menor varianza de score)
+  max_counter_wick_pct: varianza relativa 0.0000
+  min_break_distance_pts: varianza relativa 0.0000
+  min_or_width_pts: varianza relativa 0.0000
+  max_or_width_pts: varianza relativa 0.0000
+  tp_rr: varianza relativa 0.0000
+
+Configuraciones frágiles detectadas (top 10): 0
+Efficiency ratio (OOS PF / IS PF): 1.01
+Max Drawdown OOS: 3.39%
+Sharpe OOS: 1.70
+
+VEREDICTO FINAL: APTA para prop firm. Proceder con tamaño estándar.

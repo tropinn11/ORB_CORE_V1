@@ -84,7 +84,7 @@ MIN_TRADES_IS       = 100
 MIN_TRADES_OOS_FOLD = 20
 FRAGILITY_THRESHOLD = 0.30
 
-MAX_RANDOM_TRIALS = 80000
+MAX_RANDOM_TRIALS = 800000
 MAX_GRID_TRIALS   = 500
 
 OUTPUT_DIR  = Path("orb_optimization_results_MNQ")
@@ -106,7 +106,7 @@ PARAM_SPACE = {
     "sl_buffer_pts":          [1.0, 2.0, 3.0, 4.0],                # Ajustado
     "last_entry_time":        ["10:30", "11:00", "11:30", "12:00"],
     "force_close_time":       ["15:00", "15:30", "15:45"],
-    "max_trades_per_session": [1, 2],
+    "max_trades_per_session": [1],
     "use_vwap_filter":        [True, False],
 }
 
